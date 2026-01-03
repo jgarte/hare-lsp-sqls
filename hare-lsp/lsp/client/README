@@ -1,0 +1,1 @@
+lsp::client: synchronous test client for testing the Hare LSP server.
